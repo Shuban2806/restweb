@@ -30,47 +30,146 @@ Publish the website in Localhost.
 ## PROGRAM:
 
 ```
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CAMU Schedule</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Spice Garden - Administration</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <nav class="navbar navbar-dark bg-primary px-4">
-    <span class="navbar-brand fs-4">CAMU Schedule</span>
-    <span class="navbar-text text-white">Your Name</span>
-  </nav>
-
-  <main class="container my-4">
-    <h1 class="text-center mb-4">Class Timetable</h1>
-
-    <div class="table-responsive">
-      <table class="table table-bordered table-striped table-hover text-center align-middle">
-        <thead class="table-primary">
-          <tr>
-            <th>Day</th>
-            <th>9:00–9:50</th>
-            <th>10:00–10:50</th>
-            <th>11:00–11:50</th>
-            <th>1:00–1:50</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><th>Monday</th><td>Math</td><td>English</td><td>Science</td><td>History</td></tr>
-          <tr><th>Tuesday</th><td>Science</td><td>Math</td><td>History</td><td>English</td></tr>
-          <tr><th>Wednesday</th><td>English</td><td>History</td><td>Math</td><td>Science</td></tr>
-          <tr><th>Thursday</th><td>History</td><td>Science</td><td>English</td><td>Math</td></tr>
-          <tr><th>Friday</th><td>Math</td><td>Science</td><td>English</td><td>History</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <header>
+    <img src="images/logo.png" alt="Spice Garden logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="administration.html">Administration</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Our Administration</h1>
+    <section class="grid">
+      <div class="item"><img src="images/person1.jpg" alt="Person 1"><h3>Virat Kohli</h3><p>Owner</p></div>
+      <div class="item"><img src="images/person2.jpg" alt="Person 2"><h3>MS Dhoni</h3><p>Executive Chef</p></div>
+      <div class="item"><img src="images/person3.jpg" alt="Person 3"><h3>KL Rahul</h3><p>Restaurant Manager</p></div>
+      <div class="item"><img src="images/person4.jpg" alt="Person 4"><h3>Shreyas Iyer</h3><p>Head Waiter</p></div>
+      <div class="item"><img src="images/person5.jpg" alt="Person 5"><h3>Rohit Sharma</h3><p>Accountant</p></div>
+      <div class="item"><img src="images/person6.jpg" alt="Person 6"><h3>Hardik Pandya</h3><p>Customer Relations Officer</p></div>
+    </section>
   </main>
+  <footer>
+    <img src="images/logo.png" alt="Logo" class="footer-logo">
+    <p>&copy; 2026 Spice Garden</p>
+  </footer>
+</body>
+</html>
 
-  <footer class="bg-light text-center py-3">
-    <p class="mb-0">Created by Your Name</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice Garden - Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Spice Garden logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="administration.html">Administration</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <section class="contact-box">
+      <h3>Address</h3>
+      <p>Spice Garden, 12 Temple Street,<br>Mangadu, Chennai - 600122,<br>Tamil Nadu, India</p>
+      <h3>Phone</h3>
+      <p>+91 934********</p>
+      <h3>E-mail</h3>
+      <p><a href="mailto:shuban2806@gmail.com">shuban2806@gmail.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <img src="images/logo.png" alt="Logo" class="footer-logo">
+    <p>&copy; 2026 Spice Garden</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice Garden - Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Spice Garden logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="administration.html">Administration</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <section class="contact-box">
+      <h3>Address</h3>
+      <p>Spice Garden, 12 Temple Street,<br>Mangadu, Chennai - 600122,<br>Tamil Nadu, India</p>
+      <h3>Phone</h3>
+      <p>+91 934********</p>
+      <h3>E-mail</h3>
+      <p><a href="mailto:shuban2806@gmail.com">shuban2806@gmail.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <img src="images/logo.png" alt="Logo" class="footer-logo">
+    <p>&copy; 2026 Spice Garden</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice Garden - Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Spice Garden logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="administration.html">Administration</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <section class="contact-box">
+      <h3>Address</h3>
+      <p>Spice Garden, 12 Temple Street,<br>Mangadu, Chennai - 600122,<br>Tamil Nadu, India</p>
+      <h3>Phone</h3>
+      <p>+91 934********</p>
+      <h3>E-mail</h3>
+      <p><a href="mailto:shuban2806@gmail.com">shuban2806@gmail.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <img src="images/logo.png" alt="Logo" class="footer-logo">
+    <p>&copy; 2026 Spice Garden</p>
   </footer>
 </body>
 </html>
@@ -78,8 +177,10 @@ Publish the website in Localhost.
 
 ## OUTPUT:
 
-<img width="1912" height="1073" alt="image" src="https://github.com/user-attachments/assets/68976e5f-e2e7-4712-bd81-1c79fbe8d3d7" />
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
